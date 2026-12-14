@@ -1,4 +1,14 @@
-- course: "COMP1021: Introduction to Computer Science"
+- course: "COMP4651: Cloud Computing and Big Data Systems"
+  role: "Teaching Assistant"
+  institution: "The Hong Kong University of Science and Technology (HKUST)"
+  semester: "2026 Fall"
+
+- course: "COMP4651: Cloud Computing and Big Data Systems"
   # role: "Teaching Assistant"
   institution: "The Hong Kong University of Science and Technology (HKUST)"
-  semester: "2025 Spring" 
+  semester: "2025 Fall"
+
+- course: "COMP4321: Search Engines for Web and Enterprise Data"
+  # role: "Teaching Assistant"
+  institution: "The Hong Kong University of Science and Technology (HKUST)"
+  semester: "2025 Spring"

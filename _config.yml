@@ -9,45 +9,45 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "LIU Qianli's Homepage"
+title                    : "WANG Haodong's Homepage"
 title_separator          : "-"
-name                     : &name "LIU Qianli"
+name                     : &name "WANG Haodong"
 description              : &description "personal description"
-url                      : https://liu-km.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-# baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "liu-km/liu-km.github.io"
+url                      : https://haodongwang01.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+baseurl                  : "/resume" # the subpath of your site, e.g. "/blog"
+repository               : "haodongwang01/resume"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.JPG"
-  name             : "LIU Qianli"
+  avatar           : "whd.png" # filename of avatar image placed in /images/, e.g. "avatar.jpg"
+  name             : "WANG Haodong"
   pronouns         : "He/Him" # Pronouns for the author
-  shortname        : "KM" # Short name for the author
-  bio              : "Year 1 PhD student in the Department of Computer Science and Engineering at HKUST."
+  shortname        : "Haodong" # Short name for the author
+  bio              : "Year 3 PhD student in the Department of Computer Science and Engineering at HKUST."
   location         : "Hong Kong"
-  employer         : "the Hong Kong University of Science and Technology (HKUST)"
+  employer         : "The Hong Kong University of Science and Technology (HKUST)"
   # uri              : # URL
-  email            : "qianli [dot] liu [at] connect [dot] ust [dot] hk" # Email address
+  email            : "hwanghb [at] connect [dot] ust [dot] hk" # Email address
 
   # Academic websites
   academia         : # URL
   # arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=8SLVF5YAAAAJ"
+  googlescholar    : "https://scholar.google.co.uk/citations?hl=zh-CN&user=VvdQ3nwAAAAJ"
   # impactstory      : # URL
-  orcid            : "https://orcid.org/0009-0007-1292-973X"
+  orcid            : "https://orcid.org/0009-0001-8977-850X"
   # semantic         : # URL
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : "https://www.researchgate.net/profile/Qianli-Liu-8"
+  researchgate     : "https://www.researchgate.net/profile/Haodong-Wang-28"
   # scopus           : # URL
 
   # Repositories and software development
   # bitbucket        : # Username - Update with your username on the site
   # codepen          : # Username
   # dribbble         : # Username
-  # github           : "academicpages"
+  github           : "haodongwang01"
   # kaggle           : # Username  
   # stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -178,6 +178,8 @@ exclude:
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
+  - "images/gallery/*.jpg" # Only serve the WebP versions of the gallery photos.
+  - jekyll-server.*.log
   - LICENSE
   - local
   - log

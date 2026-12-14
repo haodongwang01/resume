@@ -1,0 +1,53 @@
+{% if include.papers.size > 0 %}
+{% assign months = include.papers | group_by_exp: "pub", "pub.sort_month | default: pub.date" | sort: "name" | reverse %}
+<section class="publication">
+<h3 class="pub-group-title">{{ include.heading | escape }}</h3>
+{% for month in months %}
+  {% for pub in month.items %}
+  <article class="pub-item">
+    {% if pub.overview_image and pub.overview_image != "" %}
+    <a class="pub-overview image-popup" href="{{ pub.overview_image | relative_url }}"
+       aria-label="Enlarge {{ pub.name | escape }} overview">
+      <img src="{{ pub.overview_image | relative_url }}" alt="{{ pub.overview_alt | escape }}"
+           {% if pub.overview_size %}width="{{ pub.overview_size.width }}" height="{{ pub.overview_size.height }}"{% endif %}
+           loading="lazy">
+    </a>
+    {% endif %}
+    <div class="pub-details">
+      <h4 class="pub-title">
+        {% if pub.paper_url and pub.paper_url != "" %}
+        <a href="{{ pub.paper_url | escape }}" target="_blank" rel="noopener noreferrer">{{ pub.title | escape }}</a>
+        {% else %}
+        {{ pub.title | escape }}
+        {% endif %}
+      </h4>
+      <div class="pub-authors">
+        {{ pub.authors | escape | replace: "Haodong Wang", "<strong>Haodong Wang</strong>" }}
+        {% if pub.authors contains "*" %}<small>(* equal contribution)</small>{% endif %}
+      </div>
+      <div class="pub-venue">
+        {{ pub.venue | escape }}
+        {% if pub.venue == "arXiv" %}
+        {% assign version_month = pub.revised | default: pub.date %}
+        <time datetime="{{ version_month }}">{{ version_month | replace: "-", "." }}</time>
+        {% elsif pub.ccf %}
+        <span class="pub-ccf">CCF-{{ pub.ccf | escape }}</span>
+        {% endif %}
+      </div>
+      <div class="pub-links">
+        {% if pub.pdf_url and pub.pdf_url != "" %}
+        <a href="{{ pub.pdf_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+        {% endif %}
+        {% if pub.code_url and pub.code_url != "" %}
+        <a href="{{ pub.code_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+        {% endif %}
+        {% if pub.project_url and pub.project_url != "" %}
+        <a href="{{ pub.project_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-link" aria-hidden="true"></i> Project</a>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+{% endfor %}
+</section>
+{% endif %}

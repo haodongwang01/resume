@@ -1,3 +1,37 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
+<script>
+  // Keep each album separate from the publication figures.
+  $('.gallery-photos').each(function () {
+    $(this).magnificPopup({
+      delegate: 'a',
+      type: 'image',
+      gallery: { enabled: true }
+    });
+  });
+
+  // The theme moves links into a dropdown as the header narrows.
+  (function () {
+    const nav = document.getElementById('site-nav');
+    const toggle = nav.querySelector('button');
+
+    function syncMenuState() {
+      toggle.setAttribute('aria-expanded', String(toggle.classList.contains('close')));
+    }
+
+    toggle.addEventListener('click', syncMenuState);
+    window.addEventListener('resize', syncMenuState);
+    document.addEventListener('click', function (event) {
+      if (toggle.classList.contains('close') && !toggle.contains(event.target)) {
+        toggle.click();
+      }
+    });
+    nav.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && toggle.classList.contains('close')) {
+        toggle.click();
+        toggle.focus();
+      }
+    });
+  })();
+</script>
 
 {% include analytics.html %}

@@ -1,6 +1,180 @@
-- title: "MELL: Memory Efficient Large Language Model Serving System via Online Dynamic Scheduling"
-  authors: "Qianli Liu, Zicong Hong, Peng Li, Fahao Chen and Song Guo"
-  venue: "INFOCOM 2025"
-  date: 2024-12
-  paper_url: ""  # 可选，如有论文链接请填写
-  code_url: ""   # 可选，如有代码仓库链接请填写 
+# Set lead_author for first or co-first authorship. Other papers appear under collaborations.
+# date is the publication or first submission month. revised is the latest arXiv revision.
+# Optional sort_month overrides display order only.
+# ccf is the venue's rank (A, B or C) in the 7th CCF directory. Omit for preprints.
+# Group the December additions together in the author's preferred order.
+- name: SteerQuant
+  lead_author: true
+  title: "SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models"
+  authors: "Yunhan Wang*, Haodong Wang*, Zhiming Liu, Zicong Hong, Qianli Liu, Xiaoyi Pang, Yangjia Hu, Quanxin Shou, Yikun Miao, Song Guo"
+  venue: "arXiv"
+  date: "2026-09"
+  revised: "2026-11"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2609.39056"
+  paper_url: "https://arxiv.org/abs/2609.39056"
+  code_url: "https://github.com/CathyyW/Steerquant"
+  project_url: "https://cathyyw.github.io/Steerquant-Website/"
+  overview_image: "/images/publications/steerquant.png"
+  overview_size: { width: 1584, height: 888 }
+  overview_alt: "Figure 2. SteerQuant measures how quantization errors affect actions, then calibrates shared weights and stream-specific activations for inference."
+
+- name: Sparse-WAM
+  lead_author: true
+  title: "Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination"
+  authors: "Xinling Xie*, Haodong Wang*, Jiazhi Mi, Zhiming Liu, Zicong Hong, Xiaoyi Pang, Qianli Liu, Yangjia Hu, Zhengyang Yan, Ying Chen, Song Guo"
+  venue: "arXiv"
+  date: "2026-09"
+  revised: "2026-11"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2609.38984"
+  paper_url: "https://arxiv.org/abs/2609.38984"
+  code_url: "https://github.com/Rockylix/Sparse-WAM"
+  project_url: "https://rockylix.github.io/Sparse-WAM.github.io/"
+  overview_image: "/images/publications/sparse-wam.png"
+  overview_size: { width: 1576, height: 864 }
+  overview_alt: "Figure 3. Sparse-WAM uses attention from action tokens to select future-frame tokens for subsequent denoising steps."
+
+- name: MosaicQuant
+  lead_author: true
+  title: "MosaicQuant: Inlier-Outlier Disaggregation for Unified 4-Bit LLM Quantization"
+  authors: "Yangjia Hu*, Haodong Wang*, Zicong Hong, Qianli Liu, Quanxin Shou, Jian Lin, Song Guo, Xiaowei Shen, Xiangjun Huang, Dian Wang, Jian Yang"
+  venue: "arXiv"
+  date: "2026-06"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2606.15652"
+  paper_url: "https://arxiv.org/abs/2606.15652"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/mosaicquant.png"
+  overview_size: { width: 1568, height: 488 }
+  overview_alt: "Figure 1. MosaicQuant smooths activation outliers and splits weights into a dense base and a sparse residual."
+
+- name: D2MoE+
+  lead_author: true
+  title: "D2MoE+: Efficient On-Device Serving of MoE LLMs Via Dual Routing and Dynamic Scheduling"
+  authors: "Haodong Wang, Junjie Liu, Qihua Zhou, Zicong Hong, Jian Yang, Xiaowei Shen, Song Guo"
+  venue: "IEEE Transactions on Mobile Computing (TMC), 2026"
+  ccf: A
+  date: "2026-10"
+  sort_month: "2026-12"
+  pdf_url: "https://ieeexplore.ieee.org/document/11727056/"
+  paper_url: "https://doi.org/10.1109/TMC.2026.3741696"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/d2moe-plus.png"
+  overview_size: { width: 600, height: 366 }
+  overview_alt: "D2MoE+ combines an adaptive token-wise router, a hierarchical nested quantizer and a dual-path bitstream scheduler."
+
+- name: OnlineWM
+  title: "OnlineWM: Causality-Aware Active Online Learning for Effective World Modeling"
+  authors: "Yikun Miao, Fangqi Zhu, Quanxin Shou, Xiaoyi Pang, Zhengyang Yan, Junhao Li, Haodong Wang, Zicong Hong, Song Guo"
+  venue: "arXiv"
+  date: "2026-09"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2609.23753"
+  paper_url: "https://arxiv.org/abs/2609.23753"
+  code_url: ""
+  project_url: "https://onlinewm.github.io/"
+  overview_image: "/images/publications/onlinewm.png"
+  overview_size: { width: 1413, height: 807 }
+  overview_alt: "Figure 2. OnlineWM scores parallel simulations, selects training samples and constructs counterfactual pairs to update the world model."
+
+- name: UnifiedKV
+  title: "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving"
+  authors: "Jiazhi Mi, Zicong Hong, Jian Lin, Ye Yang, Jiawei You, Haodong Wang, Yi Xiong, Qianli Liu, Yangjia Hu, Bochao Wang, Song Guo"
+  venue: "arXiv"
+  date: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2612.15197"
+  paper_url: "https://arxiv.org/abs/2612.15197"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/unifiedkv.png"
+  overview_size: { width: 1476, height: 804 }
+  overview_alt: "Figure 6. UnifiedKV pools GPU memory across prefill and decode nodes and retrieves remote KV blocks over NVLink."
+
+- name: TwinQuant
+  lead_author: true
+  title: "TwinQuant: Learnable Subspace Decomposition for 4-Bit LLM Quantization"
+  authors: "Haodong Wang, Junjie Liu, Zicong Hong, Qianli Liu, Jian Lin, Song Guo, Xu Chen"
+  venue: "ICML 2026"
+  ccf: A
+  date: "2026-07"
+  pdf_url: "https://arxiv.org/pdf/2606.01556"
+  paper_url: "https://proceedings.mlr.press/v306/wang26el.html"
+  code_url: "https://github.com/haodongwang01/TwinQuant"
+  project_url: ""
+  overview_image: "/images/publications/twinquant.png"
+  overview_size: { width: 1476, height: 420 }
+  overview_alt: "Figure 3. TwinQuant decomposes the weights in attention and feed-forward layers into low-rank and residual components."
+
+- name: FlashServe
+  title: "FlashServe: Adaptive Kernel Provision for Quantized LLM Serving"
+  authors: "Yuyan Chen, Haodong Wang, Junyuan Liang, Wuhui Chen, Zicong Hong, Song Guo, Ruiyan Zhuang and Yi Quan"
+  venue: "ICDCS 2026"
+  ccf: B
+  date: "2026-06"
+  sort_month: "2025-10"
+  pdf_url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11619182"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/11619182"
+  code_url: ""
+  project_url: ""
+  overview_image: ""
+  overview_alt: ""
+
+- name: KVDrive
+  title: "KVDrive: A Holistic Multi-Tier KV Cache Management System for Long-Context LLM Inference"
+  authors: "Jian Lin, Jiazhi Mi, Zicong Hong, Haodong Wang, Qianli Liu, Haoyue Zhang, Peng Li, Song Guo"
+  venue: "SIGMOD 2026"
+  ccf: A
+  date: "2026-05"
+  pdf_url: "https://arxiv.org/pdf/2605.18071"
+  paper_url: "https://arxiv.org/abs/2605.18071"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/kvdrive.png"
+  overview_size: { width: 1400, height: 995 }
+  overview_alt: "Figure 6. KVDrive selects and fetches KV cache entries across GPU memory, DRAM and SSD during decoding."
+
+- name: PPAI
+  title: "PPAI: Enabling Personalized LLM Agent Interoperability for Collaborative Edge Intelligence"
+  authors: "Zile Wang, Qianli Liu, Kaibin Guo, Haodong Wang, Jian Lin, Zicong Hong and Song Guo"
+  venue: "INFOCOM 2026"
+  ccf: A
+  date: "2026-05"
+  pdf_url: "https://arxiv.org/pdf/2605.18067"
+  paper_url: "https://arxiv.org/abs/2605.18067"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/ppai.png"
+  overview_size: { width: 1280, height: 640 }
+  overview_alt: "Figure 5. PPAI scores how well each agent fits a query and schedules the task across peers."
+
+- name: Director
+  title: "Director: Accelerating Distributed MoE Serving via Online Proactive Expert Placement"
+  authors: "Qianli Liu, Kaibin Guo, Zicong Hong, Peng Li, Fahao Chen, Haodong Wang, Jian Lin, Song Guo"
+  venue: "INFOCOM 2026"
+  ccf: A
+  date: "2026-05"
+  pdf_url: "https://arxiv.org/pdf/2607.08782"
+  paper_url: "https://arxiv.org/abs/2607.08782"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/director.png"
+  overview_size: { width: 1338, height: 618 }
+  overview_alt: "Figure 4. Director predicts request routing, optimizes expert placement and migrates experts between GPUs."
+
+- name: D2MoE
+  lead_author: true
+  title: "D2MoE: Dual Routing and Dynamic Scheduling for Efficient On-Device MoE-based LLM Serving"
+  authors: "Haodong Wang, Qihua Zhou, Zicong Hong and Song Guo"
+  venue: "The 31st Annual International Conference on Mobile Computing and Networking (ACM MOBICOM '25)"
+  ccf: A
+  date: "2025-10"
+  pdf_url: "https://arxiv.org/pdf/2504.15299"
+  paper_url: "https://dl.acm.org/doi/10.1145/3680207.3723493"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/d2moe.png"
+  overview_size: { width: 1250, height: 985 }
+  overview_alt: "Figure 4. D2MoE combines token-level bit-width selection, nested weight quantization and an I/O and compute pipeline."

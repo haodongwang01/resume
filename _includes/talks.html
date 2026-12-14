@@ -1,0 +1,14 @@
+<div class="talks-list">
+{% for talk in site.data.talks %}
+  <article class="talk-item">
+    <h3{% if talk.lang %} lang="{{ talk.lang | escape }}"{% endif %}>{{ talk.title | escape }}</h3>
+    <div class="talk-info">
+      {% if talk.url %}<a href="{{ talk.url | escape }}" target="_blank" rel="noopener noreferrer">{{ talk.venue | escape }}</a>{% else %}{{ talk.venue | escape }}{% endif %}
+      {% if talk.type %} · {{ talk.type | escape }}{% endif %}
+      {% if talk.location %} · <span>{{ talk.location | escape }}</span>{% endif %}
+      {% if talk.date %} · <span>{{ talk.date | escape }}</span>{% endif %}
+      {% if talk.video_url %} · <a href="{{ talk.video_url | escape }}" target="_blank" rel="noopener noreferrer">Video</a>{% endif %}
+    </div>
+  </article>
+{% endfor %}
+</div>

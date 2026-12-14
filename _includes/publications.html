@@ -1,0 +1,4 @@
+{% assign lead_papers = site.data.publications | where_exp: "pub", "pub.lead_author == true" %}
+{% assign collaborations = site.data.publications | where_exp: "pub", "pub.lead_author != true" %}
+{% include publication-group.html heading="First & Co-First Author Papers" papers=lead_papers %}
+{% include publication-group.html heading="Collaborative Papers" papers=collaborations %}

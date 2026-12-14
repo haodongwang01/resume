@@ -1,0 +1,41 @@
+# Each file has a thumbnail (-thumb.webp) and a larger view (.webp) in images/gallery/web/.
+# Width and height describe the thumbnail. Events and photos appear in the order below.
+- event: "ICML 2026"
+  location: "Seoul, South Korea"
+  photos:
+    - file: ICML26_1
+      width: 768
+      height: 512
+      alt: "Four attendees in front of the ICML 2026 sign at COEX"
+    - file: ICML26_2
+      width: 768
+      height: 576
+      alt: "Presenting the TwinQuant poster at ICML 2026"
+
+- event: "A*STAR"
+  location: "Singapore"
+  photos:
+    - file: ASTAR
+      width: 768
+      height: 576
+      alt: "Two researchers beside the Institute for Infocomm Research sign at A*STAR"
+
+- event: "Mitacs Globalink"
+  location: "Victoria, Canada"
+  photos:
+    - file: Mitacs_1
+      width: 768
+      height: 512
+      alt: "Outdoor group photo during the Mitacs Globalink research internship"
+    - file: Mitacs_2
+      width: 768
+      height: 512
+      alt: "Three people standing together beneath a tree in Victoria"
+    - file: Mitacs_3
+      width: 768
+      height: 512
+      alt: "Two people posing in the shade at the Mitacs gathering"
+    - file: Mitacs_4
+      width: 480
+      height: 640
+      alt: "Five visitors beside tall carved poles in a sunlit hall"

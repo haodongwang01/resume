@@ -195,7 +195,7 @@
     right: 0;
     padding: 0 0.5rem;
     border: 0;
-    outline: none;
+    border-radius: $border-radius;
     background-color: var(--global-base-color);
     color: #fff;
     cursor: pointer;
@@ -204,6 +204,7 @@
 
   .visible-links {
     display: table;
+    width: max-content;
 
     li {
       display: table-cell;
@@ -211,7 +212,11 @@
 
       &:first-child {
         font-weight: bold;
-        text-wrap: wrap;
+
+        @media (max-width: 32em) {
+          // Keep the name, theme switch and menu button on one line.
+          min-width: calc(100vw - 9rem);
+        }
 
         a {
           margin-left: 0;
@@ -226,6 +231,8 @@
     }
 
     #theme-toggle {
+      padding-right: 0.75rem;
+
       a {
         width: 25px;
         display: flex;
@@ -268,8 +275,19 @@
     padding: 5px;
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
-    background: #fff;
+    background: var(--global-bg-color);
     box-shadow: 0 0 10px rgba(#000, 0.25);
+
+    // Keep the last link reachable on short landscape screens.
+    @media (max-height: 30em) {
+      max-height: calc(100vh - 5rem);
+      max-height: calc(100dvh - 5rem);
+      overflow-y: auto;
+
+      li a {
+        padding-block: 6px;
+      }
+    }
 
     a {
       margin: 0;
@@ -303,7 +321,7 @@
       width: 0;
       border-style: solid;
       border-width: 0 10px 10px;
-      border-color: #fff transparent;
+      border-color: var(--global-bg-color) transparent;
       display: block;
       z-index: 1;
     }

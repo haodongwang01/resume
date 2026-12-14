@@ -1,0 +1,18 @@
+- title: "Breaking the Storage Wall: GPU–CPU–SSD Co-Design for High-Concurrency, Long-Context LLM Inference"
+  venue: "StateSys 2026 (ACM SIGOPS ATC Workshop)"
+  url: "https://workshop.sage.org.ai/"
+  type: "Invited talk"
+  location: "Hong Kong"
+  date: "Nov. 15, 2026"
+
+- title: "计算机网络与通信顶会论文精读细讲（第 15 期）"
+  lang: zh-CN
+  venue: "CCF Talk (China Computer Federation)"
+
+- title: "D2MoE: Dual Routing and Dynamic Scheduling for Efficient On-Device MoE-based LLM Serving"
+  venue: "ACM MobiCom 2025"
+  url: "https://www.sigmobile.org/mobicom/2025/program.html"
+  type: "Oral presentation"
+  location: "Hong Kong"
+  date: "Nov. 2025"
+  video_url: "https://www.youtube.com/watch?v=SKE2ABMi4ac"

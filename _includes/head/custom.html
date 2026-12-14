@@ -10,9 +10,33 @@
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="#ffffff"/>
-<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+<link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css"/>
 
+<script>
+  // Match the saved theme before the page content and footer scripts load.
+  (function () {
+    const root = document.documentElement;
+    let theme = root.dataset.theme;
+    try {
+      theme = localStorage.getItem('theme') || theme;
+    } catch (error) {
+      // Storage can be disabled in private browsing.
+    }
+    if (theme === 'dark' || (!theme && matchMedia('(prefers-color-scheme: dark)').matches)) {
+      root.dataset.theme = 'dark';
+    } else {
+      root.removeAttribute('data-theme');
+    }
+
+    const bar = document.querySelector('meta[name="theme-color"]');
+    function syncBarColor() {
+      bar.content = getComputedStyle(root).getPropertyValue('--global-bg-color').trim();
+    }
+    syncBarColor();
+    new MutationObserver(syncBarColor).observe(root, { attributeFilter: ['data-theme'] });
+  })();
+</script>
 
 <!-- Support for MatJax -->
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>

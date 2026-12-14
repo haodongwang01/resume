@@ -1,8 +1,40 @@
+- date: Nov. 2026
+  release: SteerQuant
+
+- date: Nov. 2026
+  release: Sparse-WAM
+
+- date: Oct. 2026
+  content: 'Our work "D2MoE+" is accepted by IEEE Transactions on Mobile Computing (TMC).'
+
+- date: May 2026
+  content: 'Our work "TwinQuant" is accepted by ICML 2026.'
+
+- date: Apr. 2026
+  content: 'Our work "FlashServe" is accepted by ICDCS 2026.'
+
+- date: Mar. 2026
+  content: 'Our work "KVDrive" is accepted by SIGMOD 2026.'
+
+- date: Dec. 2025
+  content: 'Our papers "PPAI" and "Director" are accepted by INFOCOM 2026.'
+
 - date: Dec. 2024
-  content: "Our work \"MELL: Memory Efficient Large Language Model Serving System via Online Dynamic Scheduling\" is accepted by INFOCOM 2025." 
+  content: 'Our work "D2MoE" is accepted by MOBICOM 2025.'
 
 - date: Sep. 2024
   content: Started Ph.D. in CSE@HKUST, supervised by Prof. Song Guo.
 
 - date: Jun. 2024
-  content: Received B.Sc. in Computing (First Class Honours) with Applied Mathematics minor from PolyU.
+  content: Received B.Sc. in Mathematics and Applied Mathematics from Harbin Institute of Technology.
+
+- date: Mar. 2024
+  content: Received Ma Zuguang Scholarship and Top10 Excellent Student Awards from Harbin Institute of Technology.
+
+- date: Nov. 2023
+  content: Received Singapore International Pre-Graduate Award@A*STAR, supervised by Prof. Zhenghua Chen. 
+
+
+- date: Jun. 2023
+  content: Received Canada Mitac Globalink Research Internship@Victoria University, supervised by Prof. Jianping Pan. 
+
