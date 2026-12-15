@@ -1,10 +1,15 @@
 ---
 permalink: /
 title: "WANG Haodong's Homepage"
+seo_title: "Haodong Wang | PhD Student in Computer Science at HKUST"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
+  - /cv/
+  - /cv-json/
+  - /resume
+  - /resume-json
 ---
 
 <style>

@@ -1,12 +1,16 @@
 ---
 layout: archive
 title: "Teaching"
+description: "Haodong Wang's teaching experience at HKUST, including COMP4651 Cloud Computing and Big Data Systems and COMP4321 Search Engines for Web and Enterprise Data."
 permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<ul>
+  {% for item in site.data.teaching %}
+    <li>
+      <strong>{{ item.course | escape }}</strong>{% if item.role %} · {{ item.role | escape }}{% endif %}<br>
+      {{ item.semester | escape }} · {{ item.institution | escape }}
+    </li>
+  {% endfor %}
+</ul>

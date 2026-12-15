@@ -1,6 +1,7 @@
 ---
 title: "MELL: Memory Efficient Large Language Model Serving System via Online Dynamic Scheduling"
 collection: publications
+sitemap: false
 category: conferences
 permalink: /publication/2024-12-06-MELL-Memory-Efficient-Large-Language-Model-Serving-System-via-Online-Dynamic-Scheduling
 # excerpt: 'This paper is about fixing template issue #693.'
