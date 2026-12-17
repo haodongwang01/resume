@@ -4,7 +4,7 @@
 <h3 class="pub-group-title">{{ include.heading | escape }}</h3>
 {% for month in months %}
   {% for pub in month.items %}
-  <article class="pub-item">
+  <article class="pub-item" id="pub-{{ pub.name | replace: '+', '-plus' | slugify }}">
     {% if pub.overview_image and pub.overview_image != "" %}
     <a class="pub-overview image-popup" href="{{ pub.overview_image | relative_url }}"
        aria-label="Enlarge {{ pub.name | escape }} overview">

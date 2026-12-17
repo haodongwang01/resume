@@ -7,7 +7,8 @@
   lead_author: true
   title: "SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models"
   authors: "Yunhan Wang*, Haodong Wang*, Zhiming Liu, Zicong Hong, Qianli Liu, Xiaoyi Pang, Yangjia Hu, Quanxin Shou, Yikun Miao, Song Guo"
-  venue: "arXiv"
+  venue: "ICLR 2027"
+  ccf: A
   date: "2026-09"
   revised: "2026-11"
   sort_month: "2026-12"
@@ -65,6 +66,36 @@
   overview_image: "/images/publications/d2moe-plus.png"
   overview_size: { width: 600, height: 366 }
   overview_alt: "D2MoE+ combines an adaptive token-wise router, a hierarchical nested quantizer and a dual-path bitstream scheduler."
+
+- name: Teach to Learn
+  title: "Teach to Learn: Hint Annealing for Self-improving LLM Reasoning"
+  authors: "Zile Wang, Zijian Li, Haodong Wang, Jian Liu, Qianli Liu, Lucas Muli, Blaze Chen, Song Guo"
+  venue: "ICLR 2027"
+  ccf: A
+  date: "2026-09"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2609.34975"
+  paper_url: "https://arxiv.org/abs/2609.34975"
+  code_url: ""
+  project_url: ""
+  overview_image: "/images/publications/teach-to-learn.png"
+  overview_size: { width: 1244, height: 389 }
+  overview_alt: "Figure 3. HATCH trains a language model to generate hints for problems it could not solve, then gradually reduces the weight of assisted solutions."
+
+- name: WING
+  title: "World Action Learning via Interaction-Centric Spectral Latent Guidance"
+  authors: "Zhiming Liu*, Yikun Miao*, Ying Chen*, Hongrui Yin, Fangqi Zhu, Xiaoyi Pang, Quanxin Shou, Zhengyang Yan, Haodong Wang, Song Guo"
+  venue: "ICLR 2027"
+  ccf: A
+  date: "2026-10"
+  sort_month: "2026-12"
+  pdf_url: "https://arxiv.org/pdf/2610.03607"
+  paper_url: "https://arxiv.org/abs/2610.03607"
+  code_url: "https://github.com/MIKUZ12/WING_code"
+  project_url: "https://mikuz12.github.io/wing/"
+  overview_image: "/images/publications/wing.png"
+  overview_size: { width: 1092, height: 433 }
+  overview_alt: "Figure 2. WING separates hand and object motion from camera motion in first-person videos and uses low-frequency patterns to guide robot actions."
 
 - name: OnlineWM
   title: "OnlineWM: Causality-Aware Active Online Learning for Effective World Modeling"
