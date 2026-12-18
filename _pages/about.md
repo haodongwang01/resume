@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', function () {
 {% for item in site.data.teaching %}
   <div class="teaching-item">
     <div class="teaching-course">{{ item.course }}{% if item.role %} · {{ item.role }}{% endif %}</div>
-    <div class="teaching-info">{{ item.semester }} · {{ item.institution }}</div>
+    <div class="teaching-info">{{ item.semester }} · Instructor: {{ item.instructor | escape }} · {{ item.institution }}</div>
   </div>
 {% endfor %}
 </div>

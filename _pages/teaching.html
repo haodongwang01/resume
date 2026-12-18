@@ -10,7 +10,7 @@ author_profile: true
   {% for item in site.data.teaching %}
     <li>
       <strong>{{ item.course | escape }}</strong>{% if item.role %} · {{ item.role | escape }}{% endif %}<br>
-      {{ item.semester | escape }} · {{ item.institution | escape }}
+      {{ item.semester | escape }} · Instructor: {{ item.instructor | escape }} · {{ item.institution | escape }}
     </li>
   {% endfor %}
 </ul>
